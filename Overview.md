@@ -1,6 +1,6 @@
 ## Basic concepts and definitions
 
-When developers share their code with the world (by "developer", I mean a programmer who is trying to share code like this, instead of just writing it for personal use), and users start using it, this involves some kind of *system* for "packaging" and "distribution". There are (up to) four basic steps in the process:
+When developers share their code with the world (by "developer", I mean a programmer who is trying to share code like this, instead of just writing it for personal use), and users start using it, this involves some kind of *system* for "packaging" and "distribution". There are (up to) five basic steps in the process:
 
 * **Packaging** — the developer creates an archive file, self-extracting installer, or some other sort of *package* that contains the needed code and data files. Depending on the system, this might include everything needed for the program to run; or it may try to use some combination of *dependencies* that are either already on the user's computer, or separately obtained during installation.
 
@@ -27,3 +27,37 @@ This guide is intended to empower you, as a user, to:
 * Adjust those instructions to your personal circumstances as necessary;
 * Choose between different retrieval methods, when multiple methods are available;
 * (*specifically for users who also program in Python*) Distinguish between *applications* and *libraries* and make sensible choices depending on your planned use of the code.
+
+## Topics
+
+### Tutorials
+
+* Installing a test package using Pipx
+
+### How-to Guides
+
+* How to Choose and Obtain Python Installation Tools
+
+* How (and Why) to Control the Installation Location
+
+* How to `pip install`, Even if you Aren't Using Pip
+
+* Using [PyPI](https://pypi.org/) for ~~Fun and Profit~~ Research and Security
+
+### Explanation
+
+* How Python's packaging systems work
+
+* About Virtual Environments
+
+* Understanding Wheels, Source Distributions ("sdists") and Source Trees
+
+* Understanding Applications and Libraries
+
+* PyPI: its Purpose and History
+
+* FAQ for [PEP 668](https://peps.python.org/pep-0668/) and "Externally Managed Environments"
+
+### Reference
+
+* Common Python packaging tools and their purposes
