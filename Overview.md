@@ -16,7 +16,7 @@ However, keep in mind a few caveats:
 
 1. Generally, you will be expected to know [how to install and run Python](https://wiki.python.org/moin/BeginnersGuide) on your system. (There are some complications involved in maintaining multiple versions of Python on the same system, which will be discussed here, for those who need it.)
 
-1. Generally, you will be expected to know how to use a [command line](https://en.wikipedia.org/wiki/Command-line_interface) on your system. You should especially make sure that you understand the concept of a [current working directory](https://stackoverflow.com/questions/45591428) ([also](https://en.wikipedia.org/wiki%28Working_directory%29) and the [`PATH` environment variable](https://en.wikipedia.org/wiki/PATH_%28variable%29).
+1. Generally, you will be expected to know how to use a [command line](https://en.wikipedia.org/wiki/Command-line_interface) on your system. You should especially make sure that you understand the concept of a [current working directory](https://stackoverflow.com/questions/45591428) ([also](https://en.wikipedia.org/wiki/Working_directory)) and the [`PATH` environment variable](https://en.wikipedia.org/wiki/PATH_%28variable%29).
 
 1. This documentation does *not* cover the needs of *developers*. That is: if you already program in Python and are interested in becoming a developer, please start with the [Python Packaging User Guide](https://packaging.python.org/en/latest/), which is maintained by the [Python Packaging Authority](https://www.pypa.io/en/latest/) (which is *not* actually intended to be an authoritative or governing body; the name is an old in-joke).
 
