@@ -42,7 +42,7 @@ When developers share their code with the world (by "developer", I mean a progra
 
 ### Tutorials
 
-* Installing a test package using Pipx
+* Installing a Simple Python Application with Pipx
 
 ### How-to Guides
 
@@ -52,7 +52,7 @@ When developers share their code with the world (by "developer", I mean a progra
 
 * How to `pip install`, Even if you Aren't Using Pip
 
-* Using [PyPI](https://pypi.org/) for ~~Fun and Profit~~ Research and Security
+* Using PyPI for ~~Fun and Profit~~ Research and Security
 
 ### Explanation
 
@@ -60,14 +60,14 @@ When developers share their code with the world (by "developer", I mean a progra
 
 * About Virtual Environments
 
-* Understanding Wheels, Source Distributions ("sdists") and Source Trees
+* Understanding Wheels, Source Distributions and Source Trees
 
 * Understanding Applications and Libraries
 
 * PyPI: its Purpose and History
 
-* FAQ for [PEP 668](https://peps.python.org/pep-0668/) and "Externally Managed Environments"
+* FAQ for PEP 668 and "Externally Managed Environments"
 
 ### Reference
 
-* Common Python packaging tools and their purposes
+* Common Python Packaging Tools for Users, and Their Purposes
